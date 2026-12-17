@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Halve",
+      "hasCanvas": false,
+      "bodyTextLen": 37,
+      "bodyTextHash": "bea99bb7dc108188a60842cc9a38b8ee78dd99441cbe2374f5c0e606aec038bb",
+      "bodyTextPrefix": "Halve Your stems, ready when you are.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Halve",
+      "hasCanvas": false,
+      "bodyTextLen": 154,
+      "bodyTextHash": "8477709b49014aa49683313c93fc4166cc78231e012a99e6c9928bed22b09fa7",
+      "bodyTextPrefix": "Play Record Add All (3) Added Midnight Signal Northline Quiet Ro",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

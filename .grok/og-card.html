@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      @font-face {
+        font-family: "Outfit";
+        src: url("file:///workspace/node_modules/@fontsource/outfit/files/outfit-latin-800-normal.woff2")
+          format("woff2");
+        font-weight: 800;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Outfit";
+        src: url("file:///workspace/node_modules/@fontsource/outfit/files/outfit-latin-500-normal.woff2")
+          format("woff2");
+        font-weight: 500;
+        font-style: normal;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #121212;
+      }
+      .card {
+        width: 1200px;
+        height: 630px;
+        position: relative;
+        background:
+          radial-gradient(ellipse 70% 80% at 50% 42%, rgba(29, 185, 84, 0.18), transparent 62%),
+          #121212;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+      }
+      .glow {
+        position: absolute;
+        width: 520px;
+        height: 520px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(29, 185, 84, 0.22), transparent 68%);
+        filter: blur(8px);
+      }
+      .lockup {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+      }
+      .mark {
+        width: 92px;
+        height: 92px;
+      }
+      h1 {
+        font-family: "Outfit", sans-serif;
+        font-weight: 800;
+        font-size: 148px;
+        line-height: 0.9;
+        letter-spacing: -4px;
+        color: #1db954;
+      }
+      p {
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        font-size: 36px;
+        line-height: 1;
+        letter-spacing: 0.2px;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="glow"></div>
+      <div class="lockup">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#181818" />
+          <path fill="#ffffff" d="M14.2 6.2a10 10 0 0 0 0 19.6z" />
+          <path fill="#1DB954" d="M17.8 6.2a10 10 0 0 1 0 19.6z" />
+        </svg>
+        <h1>halve</h1>
+        <p>Split the night.</p>
+      </div>
+    </div>
+  </body>
+</html>
